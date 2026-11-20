@@ -1,8 +1,4 @@
-# about me
-
-likes: premier league, twitch, chess
-
-# projects
+# recent cool stuff
 
 ### Flip 7
 Reinforcement learning agents (q-learning and proximal policy optimization) that play the push-your-luck card game [Flip 7](https://boardgamegeek.com/boardgame/420087/flip-7).
@@ -13,11 +9,6 @@ Reinforcement learning agents (q-learning and proximal policy optimization) that
 Uses Gemini to rank the most exciting European football matches this week so you can plan your football watching.
 
 [Check it out here](https://football-weekend.vercel.app)
-
-### Better Front Page
-See what bttv/7tv emotes are being used across many Twitch chats on one page. Authenticate via Twitch OAuth to filter for your followed streamers.
-
-[Check it out here](https://better-front-page.vercel.app)
 
 ### Lichess Chat Translator
 Translates Lichess chat messages in real time — both incoming opponent messages and your outgoing replies — using Chrome's built-in Translator API.
@@ -45,6 +36,12 @@ Translates Lichess chat messages in real time — both incoming opponent message
 </a>
 <a href="https://github.com/kweithers/hearthstone-packs-simulation">
   <img align="center" src="https://github-readme-stats-kweithers-projects.vercel.app/api/pin/?theme=gotham&username=kweithers&repo=hearthstone-packs-simulation" />
+</a>
+
+## post-training open source
+
+<a href="https://github.com/kweithers/grpo-haiku">
+  <img align="center" src="https://github-readme-stats-kweithers-projects.vercel.app/api/pin/?theme=gotham&username=kweithers&repo=grpo-haiku" />
 </a>
 
 ## chess / soccer / twitch stuff
