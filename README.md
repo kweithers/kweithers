@@ -37,6 +37,9 @@ Translates Lichess chat messages in real time — both incoming opponent message
 <a href="https://github.com/kweithers/hearthstone-packs-simulation">
   <img align="center" src="https://github-readme-stats-kweithers-projects.vercel.app/api/pin/?theme=gotham&username=kweithers&repo=hearthstone-packs-simulation" />
 </a>
+<a href="https://github.com/kweithers/fantasy-football-optimizer">
+  <img align="center" src="https://github-readme-stats-kweithers-projects.vercel.app/api/pin/?theme=gotham&username=kweithers&repo=fantasy-football-optimizer" />
+</a>
 
 ## post-training open source
 
